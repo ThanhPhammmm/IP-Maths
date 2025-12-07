@@ -11,7 +11,8 @@
                  "-O0",
                 "${workspaceFolder}/sources/*.c",
                 "-o",
-                "${workspaceFolder}/build/main"
+                "${workspaceFolder}/build/main",
+                "-lm"
             ],
             "group": {
                 "kind": "build",
